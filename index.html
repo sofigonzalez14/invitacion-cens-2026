@@ -113,7 +113,7 @@ footer{margin-top:22px;font-size:15px;font-weight:600;opacity:.75}
         <h1>Acto de Egresados</h1>
         <div class="rule"></div>
         <p class="date">16.12.2026</p>
-        <p class="time">19:00 hs</p>
+        <p class="time">20:00 hs</p>
         <div class="rule"></div>
         <p class="place">LAS HERAS 47</p>
         <p class="city">Bahía Blanca</p>
@@ -173,7 +173,7 @@ document.getElementById('untie').addEventListener('click',open);
 document.getElementById('scroll').addEventListener('click',open);
 
 /* countdown */
-const target=new Date('2026-12-16T19:00:00-03:00').getTime();
+const target=new Date('2026-12-16T20:00:00-03:00').getTime();
 const el=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0');
 function tick(){const ms=target-Date.now();
   if(ms<=0){el('count').style.display='none';el('cmsg').textContent=ms>-4*3600e3?'¡Hoy es el gran día!':'¡Gracias por acompañarnos!';return}
